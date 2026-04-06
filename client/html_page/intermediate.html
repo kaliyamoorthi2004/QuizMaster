@@ -1,0 +1,188 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Intermediate HTML5 Questions</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header>
+    <h1>Intermediate HTML5 Interview Questions</h1>
+      <nav class="navbar">
+  <a href="../index.html">🏠 Home</a>
+  <a href="index.html">🏠 Basic</a>
+  <a href="intermediate.html">📘 Intermediate</a>
+  <a href="advanced.html">🚀 Advanced</a>
+</nav>
+  </header>
+  <main>
+    <section class="qa">
+      <h3>Q1: What is the difference between id and class attributes?</h3>
+      <p><strong>A:</strong> <code>id</code> is unique for an element, whereas <code>class</code> can be reused for multiple elements. <code>id</code> is used for single styling or JavaScript targeting, while <code>class</code> groups elements.</p>
+    </section>
+
+    <section class="qa">
+      <h3>Q2: What is the purpose of the <code>data-*</code> attribute in HTML5?</h3>
+      <p><strong>A:</strong> Custom attributes for storing extra data in elements. Example: <code>&lt;div data-role="admin"&gt;&lt;/div&gt;</code></p>
+    </section>
+
+    <section class="qa">
+      <h3>Q3: How is <code>&lt;section&gt;</code> different from <code>&lt;div&gt;</code>?</h3>
+      <p><strong>A:</strong> <code>&lt;section&gt;</code> is semantic and used for thematically grouped content. <code>&lt;div&gt;</code> is non-semantic and used as a generic container.</p>
+    </section>
+
+    <section class="qa">
+      <h3>Q4: What are the benefits of using semantic tags?</h3>
+      <p><strong>A:</strong> Better accessibility, SEO, readability, and structure. Examples include <code>&lt;article&gt;</code>, <code>&lt;aside&gt;</code>, <code>&lt;nav&gt;</code>.</p>
+    </section>
+
+    <section class="qa">
+      <h3>Q5: How do you create a responsive image in HTML5?</h3>
+      <p><strong>A:</strong> Use <code>&lt;img&gt;</code> with <code>srcset</code> and <code>sizes</code> attributes or the <code>&lt;picture&gt;</code> element.
+        <br>
+        <code>
+&lt;img src="small.jpg" srcset="large.jpg 1024w, medium.jpg 640w" sizes="(max-width: 600px) 480px, 800px" alt="Responsive image"&gt;
+        </code>
+      </p>
+    </section>
+
+    <section class="qa">
+      <h3>Q6: How does the <code>&lt;canvas&gt;</code> tag work?</h3>
+      <p><strong>A:</strong> <code>&lt;canvas&gt;</code> is used for drawing graphics dynamically with JavaScript. Example:
+        <br>
+        <code>
+&lt;canvas id="myCanvas" width="200" height="100"&gt;&lt;/canvas&gt;
+<script>
+  let c = document.getElementById("myCanvas");
+  let ctx = c.getContext("2d");
+  ctx.fillStyle = "blue";
+  ctx.fillRect(10, 10, 150, 75);
+</script>
+        </code>
+      </p>
+    </section>
+
+    <section class="qa">
+      <h3>Q7: What is the difference between <code>localStorage</code> and <code>sessionStorage</code>?</h3>
+      <p><strong>A:</strong> <code>localStorage</code> persists data even after the browser closes, while <code>sessionStorage</code> lasts only for the session. Both store key-value pairs in strings.</p>
+    </section>
+
+    <section class="qa">
+      <h3>Q8: What is the role of <code>&lt;meta name="viewport"&gt;</code> in HTML?</h3>
+      <p><strong>A:</strong> Controls how a webpage is displayed on mobile devices. Helps create responsive design.
+        <br>
+        <code>
+&lt;meta name="viewport" content="width=device-width, initial-scale=1.0"&gt;
+        </code>
+      </p>
+    </section>
+
+    <section class="qa">
+      <h3>Q9: What is the difference between <code>&lt;strong&gt;</code> and <code>&lt;b&gt;</code>?</h3>
+      <p><strong>A:</strong> <code>&lt;strong&gt;</code> adds semantic importance. <code>&lt;b&gt;</code> only styles the text as bold with no semantic meaning.</p>
+    </section>
+
+    <section class="qa">
+      <h3>Q10: What is the difference between <code>&lt;em&gt;</code> and <code>&lt;i&gt;</code>?</h3>
+      <p><strong>A:</strong> <code>&lt;em&gt;</code> gives emphasis semantically, <code>&lt;i&gt;</code> styles text italic without semantic importance.</p>
+    </section>
+
+    <section class="qa">
+      <h3>Q11: How can HTML5 help improve accessibility?</h3>
+      <p><strong>A:</strong> By using semantic tags and ARIA attributes, screen readers can better interpret page content.</p>
+    </section>
+
+    <section class="qa">
+      <h3>Q12: What is the <code>&lt;details&gt;</code> and <code>&lt;summary&gt;</code> tag used for?</h3>
+      <p><strong>A:</strong> They create expandable content. <code>&lt;summary&gt;</code> is the heading that toggles the <code>&lt;details&gt;</code>.
+        <br>
+        <code>
+&lt;details&gt;
+  &lt;summary&gt;More info&lt;/summary&gt;
+  &lt;p&gt;This is hidden until expanded.&lt;/p&gt;
+&lt;/details&gt;
+        </code>
+      </p>
+    </section>
+
+    <section class="qa">
+      <h3>Q13: What is the <code>&lt;output&gt;</code> tag?</h3>
+      <p><strong>A:</strong> Displays calculation or user interaction result in forms.
+        <br>
+        <code>
+&lt;form oninput="result.value=parseInt(a.value)+parseInt(b.value)"&gt;
+  &lt;input name="a" type="number"&gt; + &lt;input name="b" type="number"&gt; =
+  &lt;output name="result"&gt;&lt;/output&gt;
+&lt;/form&gt;
+        </code>
+      </p>
+    </section>
+
+    <section class="qa">
+      <h3>Q14: What are boolean attributes in HTML?</h3>
+      <p><strong>A:</strong> Attributes that don't require a value. Presence alone means true. Example: <code>disabled</code>, <code>checked</code>, <code>readonly</code>.</p>
+    </section>
+
+    <section class="qa">
+      <h3>Q15: What is the <code>&lt;mark&gt;</code> tag?</h3>
+      <p><strong>A:</strong> Highlights or marks text. Commonly used for search result highlighting.
+        <br>
+        <code>&lt;p&gt;The &lt;mark&gt;keyword&lt;/mark&gt; was found.&lt;/p&gt;</code>
+      </p>
+    </section>
+
+    <section class="qa">
+      <h3>Q16: What is the <code>hidden</code> attribute?</h3>
+      <p><strong>A:</strong> Hides the element from the document without removing it from the DOM.
+        <br>
+        <code>&lt;div hidden&gt;This won't display&lt;/div&gt;</code>
+      </p>
+    </section>
+
+    <section class="qa">
+      <h3>Q17: What is the difference between <code>disabled</code> and <code>readonly</code>?</h3>
+      <p><strong>A:</strong>
+        <ul>
+          <li><strong>disabled:</strong> Input is not editable or clickable and excluded from form submission.</li>
+          <li><strong>readonly:</strong> Input cannot be modified but is included in submission.</li>
+        </ul>
+      </p>
+    </section>
+
+    <section class="qa">
+      <h3>Q18: What is a fallback mechanism in HTML?</h3>
+      <p><strong>A:</strong> Content shown if an element isn't supported. Example:
+        <code>
+&lt;video controls&gt;
+  &lt;source src="movie.mp4" type="video/mp4"&gt;
+  Your browser does not support the video tag.
+&lt;/video&gt;
+        </code>
+      </p>
+    </section>
+
+    <section class="qa">
+      <h3>Q19: How do you group form fields?</h3>
+      <p><strong>A:</strong> Using <code>&lt;fieldset&gt;</code> and <code>&lt;legend&gt;</code> to group related fields.
+        <code>
+&lt;fieldset&gt;
+  &lt;legend&gt;Contact Info&lt;/legend&gt;
+  &lt;input type="text" name="email"&gt;
+&lt;/fieldset&gt;
+        </code>
+      </p>
+    </section>
+
+    <section class="qa">
+      <h3>Q20: What is the <code>&lt;progress&gt;</code> tag used for?</h3>
+      <p><strong>A:</strong> Shows progress of a task.
+        <br>
+        <code>&lt;progress value="70" max="100"&gt;70%&lt;/progress&gt;</code>
+      </p>
+    </section>
+  </main>
+  <footer>
+    <p>&copy; 2025 HTML5 Interview Guide | Intermediate Level</p>
+  </footer>
+</body>
+</html>

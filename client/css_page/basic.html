@@ -1,0 +1,179 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Basic CSS Questions</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header>
+    <h1>Basic CSS Interview Questions</h1>
+     <nav class="navbar">
+  <a href="../index.html">🏠 Home</a>
+  <a href="basic.html">🏠 Basic</a>
+  <a href="intermediate.html">📘 Intermediate</a>
+  <a href="advancede.html">🚀 Advanced</a>
+</nav>
+  </header>
+  <main>
+    <section class="qa">
+      <h3>Q1: What does CSS stand for?</h3>
+      <p><strong>A:</strong> CSS stands for Cascading Style Sheets. It is used to describe the style of HTML elements including layout, colors, and fonts.</p>
+    </section>
+
+    <section class="qa">
+      <h3>Q2: What are the different types of CSS?</h3>
+      <p><strong>A:</strong> Three types:
+        <ul>
+          <li><strong>Inline CSS</strong>: inside the HTML element.</li>
+          <li><strong>Internal CSS</strong>: inside &lt;style&gt; in the &lt;head&gt;.</li>
+          <li><strong>External CSS</strong>: in a separate .css file.</li>
+        </ul>
+      </p>
+    </section>
+
+    <section class="qa">
+      <h3>Q3: How do you link an external CSS file to an HTML document?</h3>
+      <p><strong>A:</strong> Use the <code>&lt;link&gt;</code> tag in the <code>&lt;head&gt;</code> section.
+        <br><code>&lt;link rel="stylesheet" href="style.css"&gt;</code>
+      </p>
+    </section>
+
+    <section class="qa">
+      <h3>Q4: What is the syntax of a CSS rule?</h3>
+      <p><strong>A:</strong> A CSS rule consists of a selector and declaration block.
+        <br><code>selector { property: value; }</code>
+      </p>
+    </section>
+
+    <section class="qa">
+      <h3>Q5: What are selectors in CSS?</h3>
+      <p><strong>A:</strong> Selectors target HTML elements for styling.
+        <br>Examples: <code>tag</code>, <code>.class</code>, <code>#id</code>, <code>*</code> (universal)
+      </p>
+    </section>
+
+    <section class="qa">
+      <h3>Q6: What is the difference between class and ID selectors?</h3>
+      <p><strong>A:</strong>
+        <ul>
+          <li><strong>.class</strong>: reusable, can be applied to multiple elements</li>
+          <li><strong>#id</strong>: unique, should be used only once</li>
+        </ul>
+      </p>
+    </section>
+
+    <section class="qa">
+      <h3>Q7: How do you write comments in CSS?</h3>
+      <p><strong>A:</strong> Use <code>/* comment */</code>. Comments are ignored by the browser.</p>
+    </section>
+
+    <section class="qa">
+      <h3>Q8: What is the Box Model?</h3>
+      <p><strong>A:</strong> The Box Model includes:
+        <ul>
+          <li><strong>Content</strong>: the actual content</li>
+          <li><strong>Padding</strong>: space around content</li>
+          <li><strong>Border</strong>: around the padding</li>
+          <li><strong>Margin</strong>: outermost space</li>
+        </ul>
+      </p>
+    </section>
+
+    <section class="qa">
+      <h3>Q9: How do you apply styles to multiple elements?</h3>
+      <p><strong>A:</strong> Use comma-separated selectors:
+        <br><code>h1, h2, p { color: green; }</code>
+      </p>
+    </section>
+
+    <section class="qa">
+      <h3>Q10: How do you center an element horizontally?</h3>
+      <p><strong>A:</strong> For block elements:
+        <br><code>margin: 0 auto;</code> (with fixed width)</p>
+    </section>
+
+    <section class="qa">
+      <h3>Q11: What is the difference between margin and padding?</h3>
+      <p><strong>A:</strong>
+        <ul>
+          <li><strong>Margin</strong>: space outside the border</li>
+          <li><strong>Padding</strong>: space inside the border</li>
+        </ul>
+      </p>
+    </section>
+
+    <section class="qa">
+      <h3>Q12: What units are available in CSS?</h3>
+      <p><strong>A:</strong>
+        <ul>
+          <li>Absolute: px, pt, cm, mm</li>
+          <li>Relative: %, em, rem, vw, vh</li>
+        </ul>
+      </p>
+    </section>
+
+    <section class="qa">
+      <h3>Q13: What is a pseudo-class?</h3>
+      <p><strong>A:</strong> It defines a special state of an element.
+        <br>Example: <code>:hover</code>, <code>:focus</code>, <code>:first-child</code>
+      </p>
+    </section>
+
+    <section class="qa">
+      <h3>Q14: What are pseudo-elements?</h3>
+      <p><strong>A:</strong> It lets you style specific parts of elements.
+        <br>Example: <code>::before</code>, <code>::after</code>
+      </p>
+    </section>
+
+    <section class="qa">
+      <h3>Q15: What is z-index in CSS?</h3>
+      <p><strong>A:</strong> Controls the stacking order of overlapping elements.
+        <br>Higher <code>z-index</code> values are on top.</p>
+    </section>
+
+    <section class="qa">
+      <h3>Q16: What is the default position value in CSS?</h3>
+      <p><strong>A:</strong> The default is <code>static</code>. Elements flow normally in the page.</p>
+    </section>
+
+    <section class="qa">
+      <h3>Q17: What is the difference between absolute and relative positioning?</h3>
+      <p><strong>A:</strong>
+        <ul>
+          <li><strong>absolute</strong>: positioned relative to the nearest positioned ancestor</li>
+          <li><strong>relative</strong>: positioned relative to its normal position</li>
+        </ul>
+      </p>
+    </section>
+
+    <section class="qa">
+      <h3>Q18: What is overflow in CSS?</h3>
+      <p><strong>A:</strong> Controls what happens when content overflows the box.
+        <br>Values: <code>visible</code>, <code>hidden</code>, <code>scroll</code>, <code>auto</code>
+      </p>
+    </section>
+
+    <section class="qa">
+      <h3>Q19: How do you apply a background image in CSS?</h3>
+      <p><strong>A:</strong> Use <code>background-image</code>:
+        <br><code>body { background-image: url('bg.jpg'); }</code>
+      </p>
+    </section>
+
+    <section class="qa">
+      <h3>Q20: How do you hide an element?</h3>
+      <p><strong>A:</strong>
+        <ul>
+          <li><code>display: none;</code> – removes element from flow</li>
+          <li><code>visibility: hidden;</code> – hides but keeps space</li>
+        </ul>
+      </p>
+    </section>
+  </main>
+  <footer>
+    <p>&copy; 2025 CSS Interview Guide | Basic Level</p>
+  </footer>
+</body>
+</html>

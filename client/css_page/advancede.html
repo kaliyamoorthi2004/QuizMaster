@@ -1,0 +1,238 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Advanced CSS Questions</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header>
+    <h1>Advanced CSS Interview Questions</h1>
+   <nav class="navbar">
+  <a href="../index.html">🏠 Home</a>
+  <a href="basic.html">🏠 Basic</a>
+  <a href="intermediate.html">📘 Intermediate</a>
+  <a href="advancede.html">🚀 Advanced</a>
+</nav>
+  </header>
+  <main>
+    <section class="qa">
+      <h3>Q1: What is the difference between relative, absolute, fixed, and sticky positioning?</h3>
+      <p><strong>A:</strong>
+        <ul>
+          <li><strong>relative</strong>: Positioned relative to its normal position.</li>
+          <li><strong>absolute</strong>: Positioned relative to the nearest positioned ancestor.</li>
+          <li><strong>fixed</strong>: Positioned relative to the viewport.</li>
+          <li><strong>sticky</strong>: Toggles between relative and fixed depending on scroll position.</li>
+        </ul>
+      </p>
+    </section>
+
+    <section class="qa">
+      <h3>Q2: What is the difference between Grid and Flexbox?</h3>
+      <p><strong>A:</strong> 
+        <ul>
+          <li><strong>Flexbox</strong>: One-dimensional layout (row or column).</li>
+          <li><strong>Grid</strong>: Two-dimensional layout (row and column).</li>
+        </ul>
+        Example:
+        <code>
+.container {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+}
+        </code>
+      </p>
+    </section>
+
+    <section class="qa">
+      <h3>Q3: What is the difference between ::before and ::after?</h3>
+      <p><strong>A:</strong> 
+        Both are pseudo-elements used to insert content before or after an element’s content.
+        <br>Example:
+        <code>
+p::before { content: "→ "; }
+p::after { content: " ←"; }
+        </code>
+      </p>
+    </section>
+
+    <section class="qa">
+      <h3>Q4: How can you create a CSS animation?</h3>
+      <p><strong>A:</strong>
+        Use <code>@keyframes</code> and the <code>animation</code> property.
+        <br>Example:
+        <code>
+@keyframes slide {
+  from { transform: translateX(0); }
+  to { transform: translateX(100px); }
+}
+div {
+  animation: slide 2s infinite;
+}
+        </code>
+      </p>
+    </section>
+
+    <section class="qa">
+      <h3>Q5: What are custom properties (CSS variables)?</h3>
+      <p><strong>A:</strong> CSS variables store values for reuse.
+        <br>Example:
+        <code>
+:root {
+  --main-color: blue;
+}
+button {
+  background-color: var(--main-color);
+}
+        </code>
+      </p>
+    </section>
+
+    <section class="qa">
+      <h3>Q6: What is specificity hierarchy in CSS?</h3>
+      <p><strong>A:</strong> CSS chooses the most specific rule when multiple rules apply.
+        <ul>
+          <li>Inline styles = 1000</li>
+          <li>ID selectors = 100</li>
+          <li>Class/attribute/pseudo-class = 10</li>
+          <li>Element/pseudo-element = 1</li>
+        </ul>
+      </p>
+    </section>
+
+    <section class="qa">
+      <h3>Q7: What is the difference between transition and animation?</h3>
+      <p><strong>A:</strong> 
+        <ul>
+          <li><strong>transition</strong>: triggered by change in property.</li>
+          <li><strong>animation</strong>: defined keyframes, can run automatically.</li>
+        </ul>
+        <code>
+transition: background 0.5s ease;
+@keyframes bounce { ... }
+        </code>
+      </p>
+    </section>
+
+    <section class="qa">
+      <h3>Q8: How does the calc() function work?</h3>
+      <p><strong>A:</strong> <code>calc()</code> allows math operations in CSS.
+        <br>Example:
+        <code>
+width: calc(100% - 50px);
+        </code>
+      </p>
+    </section>
+
+    <section class="qa">
+      <h3>Q9: What is the difference between min-width, max-width, and width?</h3>
+      <p><strong>A:</strong> 
+        <ul>
+          <li><code>width</code>: fixed width</li>
+          <li><code>min-width</code>: minimum size element can shrink to</li>
+          <li><code>max-width</code>: maximum size element can grow to</li>
+        </ul>
+      </p>
+    </section>
+
+    <section class="qa">
+      <h3>Q10: What is a media feature in media queries?</h3>
+      <p><strong>A:</strong> It defines conditions such as width, orientation, resolution.
+        <br>Example:
+        <code>@media (orientation: landscape) { ... }</code>
+      </p>
+    </section>
+
+    <section class="qa">
+      <h3>Q11: How can you prevent a flex item from growing?</h3>
+      <p><strong>A:</strong> Set <code>flex-grow: 0;</code>
+        <br>Example:
+        <code>.item { flex: 0 1 auto; }</code>
+      </p>
+    </section>
+
+    <section class="qa">
+      <h3>Q12: What is object-fit in CSS?</h3>
+      <p><strong>A:</strong> It controls how an image or video fills a container.
+        <br>Example:
+        <code>img { object-fit: cover; }</code>
+      </p>
+    </section>
+
+    <section class="qa">
+      <h3>Q13: What is the difference between visibility: hidden and opacity: 0?</h3>
+      <p><strong>A:</strong>
+        <ul>
+          <li><code>visibility: hidden</code>: hides but element still takes space</li>
+          <li><code>opacity: 0</code>: hides element but still interactive</li>
+        </ul>
+      </p>
+    </section>
+
+    <section class="qa">
+      <h3>Q14: How can you apply styles conditionally in CSS?</h3>
+      <p><strong>A:</strong> Use media queries or pseudo-classes.
+        <br>Example:
+        <code>a:hover { color: red; }</code>
+      </p>
+    </section>
+
+    <section class="qa">
+      <h3>Q15: What is isolation in CSS?</h3>
+      <p><strong>A:</strong> The <code>isolation</code> property defines a new stacking context.
+        <br>Example:
+        <code>isolation: isolate;</code>
+      </p>
+    </section>
+
+    <section class="qa">
+      <h3>Q16: What is backdrop-filter in CSS?</h3>
+      <p><strong>A:</strong> Applies a filter effect to the area behind an element.
+        <br>Example:
+        <code>.glass { backdrop-filter: blur(5px); }</code>
+      </p>
+    </section>
+
+    <section class="qa">
+      <h3>Q17: What are layered background images in CSS?</h3>
+      <p><strong>A:</strong> You can apply multiple background images using commas.
+        <br>Example:
+        <code>
+background: url(a.png), url(b.png);
+        </code>
+      </p>
+    </section>
+
+    <section class="qa">
+      <h3>Q18: How do you create a responsive text size?</h3>
+      <p><strong>A:</strong> Use relative units like vw, em, rem.
+        <br>Example:
+        <code>h1 { font-size: 5vw; }</code>
+      </p>
+    </section>
+
+    <section class="qa">
+      <h3>Q19: What is a clamp() function?</h3>
+      <p><strong>A:</strong> <code>clamp(min, val, max)</code> sets responsive values.
+        <br>Example:
+        <code>font-size: clamp(14px, 4vw, 24px);</code>
+      </p>
+    </section>
+
+    <section class="qa">
+      <h3>Q20: What is the difference between content-box and border-box?</h3>
+      <p><strong>A:</strong>
+        <ul>
+          <li><strong>content-box</strong>: width = content only</li>
+          <li><strong>border-box</strong>: width = content + padding + border</li>
+        </ul>
+        <code>* { box-sizing: border-box; }</code>
+      </p>
+    </section>
+  </main>
+  <footer>
+    <p>&copy; 2025 CSS Interview Guide | Advanced Level</p>
+  </footer>
+</body>
+</html>

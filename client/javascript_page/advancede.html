@@ -1,0 +1,210 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Advanced JavaScript Questions</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header>
+    <h1>Advanced JavaScript Interview Questions</h1>
+   <nav class="navbar">
+  <a href="../index.html">🏠 Home</a>
+  <a href="basic.html">🏠 Basic</a>
+  <a href="intermediate.html">📘 Intermediate</a>
+  <a href="advancede.html">🚀 Advanced</a>
+</nav>
+  </header>
+  <main>
+    <section class="qa">
+      <h3>Q1: What are JavaScript Generators?</h3>
+      <p><strong>A:</strong> Generators are functions that can be paused and resumed using the <code>function*</code> syntax and <code>yield</code> keyword.
+        <br>Example:
+        <code>
+function* gen() {
+  yield 1;
+  yield 2;
+}
+let g = gen();
+g.next().value; // 1
+        </code>
+      </p>
+    </section>
+
+    <section class="qa">
+      <h3>Q2: What is a Proxy in JavaScript?</h3>
+      <p><strong>A:</strong> A Proxy allows you to define custom behavior for fundamental operations (e.g. property lookup, assignment).
+        <br>Example:
+        <code>
+let handler = {
+  get: (target, prop) => prop in target ? target[prop] : 42
+};
+let p = new Proxy({}, handler);
+console.log(p.a); // 42
+        </code>
+      </p>
+    </section>
+
+    <section class="qa">
+      <h3>Q3: What is memoization in JavaScript?</h3>
+      <p><strong>A:</strong> Memoization caches the result of function calls to improve performance.
+        <br>Example:
+        <code>
+function memoize(fn) {
+  const cache = {};
+  return function(n) {
+    if (n in cache) return cache[n];
+    else return cache[n] = fn(n);
+  };
+}
+        </code>
+      </p>
+    </section>
+
+    <section class="qa">
+      <h3>Q4: What is tail call optimization?</h3>
+      <p><strong>A:</strong> It's a feature where the JavaScript engine reuses stack frames for tail calls, improving recursion performance. Supported in strict mode (some engines).</p>
+    </section>
+
+    <section class="qa">
+      <h3>Q5: What is the difference between microtasks and macrotasks?</h3>
+      <p><strong>A:</strong>
+        <ul>
+          <li><strong>Microtasks</strong>: Promises, MutationObserver</li>
+          <li><strong>Macrotasks</strong>: setTimeout, setInterval, I/O</li>
+        </ul>
+        Microtasks are executed before macrotasks.
+      </p>
+    </section>
+
+    <section class="qa">
+      <h3>Q6: What are WeakMap and WeakSet?</h3>
+      <p><strong>A:</strong>
+        <ul>
+          <li><strong>WeakMap</strong>: Key must be object, values can be garbage collected</li>
+          <li><strong>WeakSet</strong>: Stores unique objects only</li>
+        </ul>
+      </p>
+    </section>
+
+    <section class="qa">
+      <h3>Q7: What is the Reflect API in JavaScript?</h3>
+      <p><strong>A:</strong> Reflect provides methods for interceptable JavaScript operations like <code>Reflect.get</code>, <code>Reflect.set</code> etc., similar to the Proxy handler methods.</p>
+    </section>
+
+    <section class="qa">
+      <h3>Q8: What is the difference between Object.freeze and Object.seal?</h3>
+      <p><strong>A:</strong>
+        <ul>
+          <li><code>Object.freeze()</code>: makes object immutable</li>
+          <li><code>Object.seal()</code>: allows value change but prevents adding/removing properties</li>
+        </ul>
+      </p>
+    </section>
+
+    <section class="qa">
+      <h3>Q9: How does garbage collection work in JS?</h3>
+      <p><strong>A:</strong> JavaScript uses reference counting and mark-and-sweep algorithms to automatically remove objects no longer in use.</p>
+    </section>
+
+    <section class="qa">
+      <h3>Q10: What are Symbols in JavaScript?</h3>
+      <p><strong>A:</strong> Symbols are unique and immutable primitive values used as object keys.
+        <br><code>
+let sym = Symbol("id");
+let obj = { [sym]: 123 };
+        </code>
+      </p>
+    </section>
+
+    <section class="qa">
+      <h3>Q11: What is the Temporal API?</h3>
+      <p><strong>A:</strong> A modern date/time API proposal for JavaScript, offering better date handling than <code>Date</code>. It's in TC39 stage 3 (as of 2025).</p>
+    </section>
+
+    <section class="qa">
+      <h3>Q12: What is dynamic import()?</h3>
+      <p><strong>A:</strong> It allows importing modules conditionally or on demand.
+        <br><code>
+import("./math.js").then(module => module.add(2,3));
+        </code>
+      </p>
+    </section>
+
+    <section class="qa">
+      <h3>Q13: What are tagged template literals?</h3>
+      <p><strong>A:</strong> A function used to process template literals.
+        <br><code>
+function tag(strings, ...values) { return strings[0] + values[0]; }
+tag`Hello ${"World"}`;
+        </code>
+      </p>
+    </section>
+
+    <section class="qa">
+      <h3>Q14: What is function currying?</h3>
+      <p><strong>A:</strong> Currying transforms a function with multiple arguments into a sequence of functions with one argument.
+        <br><code>
+function curry(a) {
+  return function(b) {
+    return a + b;
+  }
+}
+curry(2)(3); // 5
+        </code>
+      </p>
+    </section>
+
+    <section class="qa">
+      <h3>Q15: What are mixins in JavaScript?</h3>
+      <p><strong>A:</strong> Mixins are classes or objects used to add functionality to other classes without inheritance.
+        <br>Example: combining objects with <code>Object.assign()</code>
+      </p>
+    </section>
+
+    <section class="qa">
+      <h3>Q16: Explain JavaScript engine optimization techniques.</h3>
+      <p><strong>A:</strong> Techniques include inline caching, hidden classes, just-in-time compilation (JIT), and dead code elimination.</p>
+    </section>
+
+    <section class="qa">
+      <h3>Q17: What is the difference between throttling and debouncing?</h3>
+      <p><strong>A:</strong>
+        <ul>
+          <li><strong>Debounce:</strong> Waits until user stops performing event before executing</li>
+          <li><strong>Throttle:</strong> Executes in regular intervals during continuous event</li>
+        </ul>
+      </p>
+    </section>
+
+    <section class="qa">
+      <h3>Q18: What is the module pattern in JavaScript?</h3>
+      <p><strong>A:</strong> A design pattern that uses closures to create private/public encapsulation for code organization.
+        <br><code>
+const module = (function() {
+  let secret = 42;
+  return { getSecret: () => secret };
+})();
+        </code>
+      </p>
+    </section>
+
+    <section class="qa">
+      <h3>Q19: What is a trampoline function?</h3>
+      <p><strong>A:</strong> It turns recursion into iteration by returning control to the caller and resuming as needed. Prevents stack overflow in deep recursion.
+        <br>Used in functional programming.
+      </p>
+    </section>
+
+    <section class="qa">
+      <h3>Q20: What is structural sharing in immutability?</h3>
+      <p><strong>A:</strong> Structural sharing is an optimization where unchanged parts of an object are reused in a new copy to avoid full cloning.
+        <br>Common in libraries like Immutable.js and Redux.
+      </p>
+    </section>
+  </main>
+  <footer>
+    <p>&copy; 2025 JavaScript Interview Guide | Advanced Level</p>
+  </footer>
+</body>
+</html>

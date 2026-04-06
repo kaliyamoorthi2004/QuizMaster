@@ -1,0 +1,210 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Intermediate JavaScript Questions</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header>
+    <h1>Intermediate JavaScript Interview Questions</h1>
+  <nav class="navbar">
+  <a href="../index.html">🏠 Home</a>
+  <a href="basic.html">🏠 Basic</a>
+  <a href="intermediate.html">📘 Intermediate</a>
+  <a href="advancede.html">🚀 Advanced</a>
+</nav>
+  </header>
+  <main>
+    <section class="qa">
+      <h3>Q1: What are closures in JavaScript?</h3>
+      <p><strong>A:</strong> A closure is a function that retains access to its outer scope even after the outer function has returned. 
+        <br>Example:
+        <code>
+function outer() {
+  let count = 0;
+  return function() {
+    count++;
+    return count;
+  }
+}
+const counter = outer();
+counter(); // 1
+        </code>
+      </p>
+    </section>
+
+    <section class="qa">
+      <h3>Q2: What is the difference between call, apply, and bind?</h3>
+      <p><strong>A:</strong>
+        <ul>
+          <li><code>call()</code>: Invokes the function with a given <code>this</code> and arguments (comma separated).</li>
+          <li><code>apply()</code>: Same as <code>call()</code>, but arguments are passed as an array.</li>
+          <li><code>bind()</code>: Returns a new function with bound <code>this</code> value and optional arguments.</li>
+        </ul>
+      </p>
+    </section>
+
+    <section class="qa">
+      <h3>Q3: What is the event loop in JavaScript?</h3>
+      <p><strong>A:</strong> The event loop handles asynchronous callbacks. It constantly checks the call stack and the task queue, executing queued callbacks when the stack is empty.</p>
+    </section>
+
+    <section class="qa">
+      <h3>Q4: What is the difference between synchronous and asynchronous code?</h3>
+      <p><strong>A:</strong>
+        <ul>
+          <li><strong>Synchronous:</strong> Executes line by line.</li>
+          <li><strong>Asynchronous:</strong> Allows code to run in the background without blocking.</li>
+        </ul>
+        Example: setTimeout is asynchronous.
+      </p>
+    </section>
+
+    <section class="qa">
+      <h3>Q5: What is a Promise in JavaScript?</h3>
+      <p><strong>A:</strong> A Promise represents the result of an asynchronous operation.
+        <br><code>let p = new Promise((resolve, reject) => { resolve("done"); });</code>
+      </p>
+    </section>
+
+    <section class="qa">
+      <h3>Q6: What are template literals?</h3>
+      <p><strong>A:</strong> Template literals allow embedded expressions.
+        <br><code>
+let name = "John";
+let msg = `Hello, ${name}`;
+        </code>
+      </p>
+    </section>
+
+    <section class="qa">
+      <h3>Q7: What is destructuring in JavaScript?</h3>
+      <p><strong>A:</strong> Destructuring allows unpacking values from arrays or properties from objects.
+        <br><code>
+const [a, b] = [1, 2];
+const {name} = {name: "Alice"};
+        </code>
+      </p>
+    </section>
+
+    <section class="qa">
+      <h3>Q8: What is a higher-order function?</h3>
+      <p><strong>A:</strong> A function that takes another function as an argument or returns a function.
+        <br>Example: <code>map(), filter(), reduce()</code>
+      </p>
+    </section>
+
+    <section class="qa">
+      <h3>Q9: Explain the difference between forEach and map.</h3>
+      <p><strong>A:</strong>
+        <ul>
+          <li><code>forEach</code>: Executes a function on each element, doesn't return.</li>
+          <li><code>map</code>: Returns a new array with the result of applying the function.</li>
+        </ul>
+      </p>
+    </section>
+
+    <section class="qa">
+      <h3>Q10: What is JSON and how do you parse it?</h3>
+      <p><strong>A:</strong> JSON (JavaScript Object Notation) is a format to store data.
+        <br><code>JSON.parse()</code> and <code>JSON.stringify()</code> are used to parse and convert JSON.
+      </p>
+    </section>
+
+    <section class="qa">
+      <h3>Q11: What is a module in JavaScript?</h3>
+      <p><strong>A:</strong> Modules allow code separation and reuse using <code>import</code> and <code>export</code>.
+        <br><code>export const name = "JS";<br>import { name } from './file.js';</code>
+      </p>
+    </section>
+
+    <section class="qa">
+      <h3>Q12: What are arrow functions and how are they different from regular functions?</h3>
+      <p><strong>A:</strong> Arrow functions have a concise syntax and do not bind their own <code>this</code>.
+        <br><code>const add = (a, b) => a + b;</code>
+      </p>
+    </section>
+
+    <section class="qa">
+      <h3>Q13: What is the spread operator?</h3>
+      <p><strong>A:</strong> The spread operator (<code>...</code>) expands iterable objects into individual elements.
+        <br><code>let arr = [...arr1, ...arr2];</code>
+      </p>
+    </section>
+
+    <section class="qa">
+      <h3>Q14: What is rest parameter in JS?</h3>
+      <p><strong>A:</strong> It collects all remaining parameters into an array.
+        <br><code>function sum(...args) { return args.reduce((a, b) => a + b); }</code>
+      </p>
+    </section>
+
+    <section class="qa">
+      <h3>Q15: What is a Set and Map?</h3>
+      <p><strong>A:</strong>
+        <ul>
+          <li><strong>Set</strong>: Stores unique values.</li>
+          <li><strong>Map</strong>: Stores key-value pairs with any data type as key.</li>
+        </ul>
+        <code>
+let s = new Set([1, 2]);<br>
+let m = new Map([["a", 1]]);
+        </code>
+      </p>
+    </section>
+
+    <section class="qa">
+      <h3>Q16: What is async/await in JavaScript?</h3>
+      <p><strong>A:</strong> Syntax for writing asynchronous code like synchronous. It works with Promises.
+        <br><code>
+async function getData() {
+  let result = await fetch('api');
+}
+        </code>
+      </p>
+    </section>
+
+    <section class="qa">
+      <h3>Q17: What is a shallow copy vs deep copy?</h3>
+      <p><strong>A:</strong>
+        <ul>
+          <li><strong>Shallow copy:</strong> Copies references to nested objects.</li>
+          <li><strong>Deep copy:</strong> Recursively copies all nested values.</li>
+        </ul>
+      </p>
+    </section>
+
+    <section class="qa">
+      <h3>Q18: How can you debounce a function in JS?</h3>
+      <p><strong>A:</strong> Debounce ensures a function is called only after a delay period.
+        <br><code>
+function debounce(fn, delay) {
+  let timer;
+  return function() {
+    clearTimeout(timer);
+    timer = setTimeout(() => fn.apply(this, arguments), delay);
+  }
+}
+        </code>
+      </p>
+    </section>
+
+    <section class="qa">
+      <h3>Q19: What is the typeof null?</h3>
+      <p><strong>A:</strong> <code>typeof null</code> is <code>"object"</code>. This is a well-known JavaScript bug.</p>
+    </section>
+
+    <section class="qa">
+      <h3>Q20: What is the difference between == and Object.is()?</h3>
+      <p><strong>A:</strong>
+        <code>Object.is()</code> is similar to <code>===</code> but more precise for special cases like <code>NaN</code> and <code>-0</code>.
+        <br><code>Object.is(NaN, NaN) // true</code>
+      </p>
+    </section>
+  </main>
+  <footer>
+    <p>&copy; 2025 JavaScript Interview Guide | Intermediate Level</p>
+  </footer>
+</body>
+</html>

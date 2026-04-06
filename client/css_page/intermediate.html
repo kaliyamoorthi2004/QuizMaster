@@ -1,0 +1,231 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Intermediate CSS Questions</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header>
+    <h1>Intermediate CSS Interview Questions</h1>
+     <nav class="navbar">
+  <a href="../index.html">🏠 Home</a>
+  <a href="basic.html">🏠 Basic</a>
+  <a href="intermediate.html">📘 Intermediate</a>
+  <a href="advancede.html">🚀 Advanced</a>
+</nav>
+  </header>
+  <main>
+    <section class="qa">
+      <h3>Q1: What is the difference between relative and absolute units in CSS?</h3>
+      <p><strong>A:</strong> 
+        <ul>
+          <li><strong>Relative units</strong> (%, em, rem) change depending on the context or parent element.</li>
+          <li><strong>Absolute units</strong> (px, pt, cm) are fixed and do not scale with screen size.</li>
+        </ul>
+        Example:
+        <code>body { font-size: 16px; }
+p { font-size: 1.5em; } /* 24px */</code>
+      </p>
+    </section>
+
+    <section class="qa">
+      <h3>Q2: What is the difference between visibility: hidden and display: none?</h3>
+      <p><strong>A:</strong> 
+        <ul>
+          <li><code>visibility: hidden</code> hides the element but it still takes up space.</li>
+          <li><code>display: none</code> hides the element and removes it from the document flow.</li>
+        </ul>
+        Example:
+        <code>div { visibility: hidden; }
+span { display: none; }</code>
+      </p>
+    </section>
+
+    <section class="qa">
+      <h3>Q3: How does the z-index work?</h3>
+      <p><strong>A:</strong> z-index controls the stacking order of elements on the z-axis (depth). Higher z-index elements appear on top of lower ones.
+        <br>Requires the element to be positioned (relative, absolute, etc.)
+        <br><code>div { position: relative; z-index: 10; }</code>
+      </p>
+    </section>
+
+    <section class="qa">
+      <h3>Q4: What is Flexbox?</h3>
+      <p><strong>A:</strong> Flexbox is a CSS layout module for arranging items in a row or column.
+        <br><code>display: flex; justify-content: center; align-items: center;</code>
+        <br>It simplifies responsive design and dynamic alignment.
+      </p>
+    </section>
+
+    <section class="qa">
+      <h3>Q5: How do you center an element vertically using Flexbox?</h3>
+      <p><strong>A:</strong> Apply the following to the parent container:
+        <br><code>
+display: flex;
+align-items: center;
+justify-content: center;
+height: 100vh;
+</code>
+      </p>
+    </section>
+
+    <section class="qa">
+      <h3>Q6: What is the difference between inline, block, and inline-block?</h3>
+      <p><strong>A:</strong> 
+        <ul>
+          <li><strong>inline:</strong> Does not break the line; width/height cannot be set.</li>
+          <li><strong>block:</strong> Starts on a new line and stretches full width.</li>
+          <li><strong>inline-block:</strong> Behaves inline but allows width/height.</li>
+        </ul>
+        Example:
+        <code>span { display: inline-block; width: 100px; }</code>
+      </p>
+    </section>
+
+    <section class="qa">
+      <h3>Q7: How does the cascade work in CSS?</h3>
+      <p><strong>A:</strong> The cascade resolves conflicts by using the rule with highest importance/specificity.
+        <br>Order of importance: Inline > ID > Class > Element
+        <br>Later rules override earlier ones with the same specificity.
+      </p>
+    </section>
+
+    <section class="qa">
+      <h3>Q8: What is specificity and how is it calculated?</h3>
+      <p><strong>A:</strong> Specificity is calculated using weights:
+        <ul>
+          <li>Inline styles: 1000</li>
+          <li>ID selectors: 100</li>
+          <li>Classes/attributes/pseudo-classes: 10</li>
+          <li>Elements/pseudo-elements: 1</li>
+        </ul>
+        <code>#id (100) > .class (10) > p (1)</code>
+      </p>
+    </section>
+
+    <section class="qa">
+      <h3>Q9: What are media queries?</h3>
+      <p><strong>A:</strong> Media queries make a webpage responsive by applying styles based on screen size, resolution, or device.
+        <br><code>@media (max-width: 600px) {
+  body { font-size: 14px; }
+}</code>
+      </p>
+    </section>
+
+    <section class="qa">
+      <h3>Q10: What is the difference between em and rem?</h3>
+      <p><strong>A:</strong> 
+        <ul>
+          <li><code>em</code>: Relative to parent element's font size.</li>
+          <li><code>rem</code>: Relative to root element's font size (usually html).</li>
+        </ul>
+        Example:
+        <code>html { font-size: 16px; }
+p { font-size: 1.5rem; } /* 24px */</code>
+      </p>
+    </section>
+
+    <section class="qa">
+      <h3>Q11: What is the difference between position: absolute and fixed?</h3>
+      <p><strong>A:</strong> 
+        <ul>
+          <li><strong>absolute:</strong> Relative to nearest positioned ancestor.</li>
+          <li><strong>fixed:</strong> Relative to viewport; stays in place during scroll.</li>
+        </ul>
+      </p>
+    </section>
+
+    <section class="qa">
+      <h3>Q12: How do you create a responsive grid layout in CSS?</h3>
+      <p><strong>A:</strong> Use CSS Grid:
+        <br><code>display: grid;
+grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));</code>
+        <br>It adapts columns based on screen width.
+      </p>
+    </section>
+
+    <section class="qa">
+      <h3>Q13: What are pseudo-elements?</h3>
+      <p><strong>A:</strong> They target specific parts of elements like:
+        <br><code>::before</code>, <code>::after</code>, <code>::first-line</code>
+        <br><code>p::before { content: "→ "; }</code>
+      </p>
+    </section>
+
+    <section class="qa">
+      <h3>Q14: What is inheritance in CSS?</h3>
+      <p><strong>A:</strong> Some CSS properties (like color, font-family) are inherited from parent to child elements.
+        <br>To override: <code>color: inherit;</code> or <code>initial</code>
+      </p>
+    </section>
+
+    <section class="qa">
+      <h3>Q15: How do transitions work in CSS?</h3>
+      <p><strong>A:</strong> Transitions create smooth animations on CSS property changes.
+        <br><code>button {
+  transition: background-color 0.3s ease;
+}</code>
+      </p>
+    </section>
+
+    <section class="qa">
+      <h3>Q16: What is the difference between min-width and max-width?</h3>
+      <p><strong>A:</strong> 
+        <ul>
+          <li><code>min-width</code>: Sets the minimum allowed width.</li>
+          <li><code>max-width</code>: Sets the maximum allowed width.</li>
+        </ul>
+        Useful in responsive layouts.
+      </p>
+    </section>
+
+    <section class="qa">
+      <h3>Q17: What is the difference between visibility: hidden and opacity: 0?</h3>
+      <p><strong>A:</strong> 
+        <ul>
+          <li><code>visibility: hidden</code>: Hides the element and retains layout space.</li>
+          <li><code>opacity: 0</code>: Makes the element invisible but it can still receive clicks.</li>
+        </ul>
+      </p>
+    </section>
+
+    <section class="qa">
+      <h3>Q18: What is the difference between nth-child and nth-of-type?</h3>
+      <p><strong>A:</strong> 
+        <ul>
+          <li><code>:nth-child(n)</code>: Selects the nth child regardless of type.</li>
+          <li><code>:nth-of-type(n)</code>: Selects the nth occurrence of a specific element type.</li>
+        </ul>
+      </p>
+    </section>
+
+    <section class="qa">
+      <h3>Q19: How can you make a website mobile-friendly with CSS?</h3>
+      <p><strong>A:</strong> Use:
+        <ul>
+          <li>Flexible units like % or rem</li>
+          <li>Media queries</li>
+          <li>Mobile-first design approach</li>
+        </ul>
+        Example:
+        <code>@media (max-width: 768px) { nav { flex-direction: column; } }</code>
+      </p>
+    </section>
+
+    <section class="qa">
+      <h3>Q20: What is the difference between overflow: hidden, scroll, and auto?</h3>
+      <p><strong>A:</strong> 
+        <ul>
+          <li><code>hidden</code>: Clips overflow content.</li>
+          <li><code>scroll</code>: Always shows scrollbars.</li>
+          <li><code>auto</code>: Scrollbars appear when needed.</li>
+        </ul>
+      </p>
+    </section>
+  </main>
+  <footer>
+    <p>&copy; 2025 CSS Interview Guide | Intermediate Level</p>
+  </footer>
+</body>
+</html>

@@ -1,0 +1,30 @@
+{
+  "defaults": {
+    "project": 1,
+    "env": 1
+  },
+  "actives": {
+    "project": 1,
+    "env": 1
+  },
+  "projects": [
+    {
+      "idx": 1,
+      "id": "18348000000028001",
+      "name": "QuizMaster",
+      "domain": {
+        "id": "50028879317",
+        "name": "quizmaster-60042050739.development"
+      },
+      "timezone": "Asia/Kolkata",
+      "env": [
+        {
+          "idx": 1,
+          "id": "60042050739",
+          "name": "Development",
+          "type": 3
+        }
+      ]
+    }
+  ]
+}

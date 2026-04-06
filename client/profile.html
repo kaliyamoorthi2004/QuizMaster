@@ -1,0 +1,247 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>User Profile | QuizMaster Pro</title>
+   <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <style>
+    body {
+      font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+      background: #f4f6f9;
+      margin: 0;
+      padding: 0;
+      color: #333;
+    }
+
+    .header {
+      background-color: #002b5c;
+      padding: 1rem 2rem;
+      color: white;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+    }
+
+    .logo {
+      font-size: 1.6rem;
+      font-weight: bold;
+    }
+
+    .nav-links {
+      display: flex;
+      gap: 1.2rem;
+    }
+
+    .nav-links a {
+      color: white;
+      text-decoration: none;
+      font-weight: 500;
+    }
+
+    .nav-links a:hover {
+      color: #ffd700;
+    }
+
+    .profile-container {
+      max-width: 1000px;
+      margin: 2rem auto;
+      background: white;
+      border-radius: 10px;
+      padding: 2rem;
+      box-shadow: 0 4px 12px rgba(0,0,0,0.1);
+    }
+
+    .profile-header {
+      display: flex;
+      gap: 2rem;
+      align-items: center;
+    }
+
+    .profile-header img {
+      width: 120px;
+      height: 120px;
+      border-radius: 50%;
+      border: 4px solid #4A90E2;
+    }
+
+    .profile-details h2 {
+      margin: 0 0 0.5rem;
+    }
+
+    .profile-details p {
+      color: #555;
+      font-size: 0.95rem;
+    }
+
+    .stats {
+      display: flex;
+      justify-content: space-around;
+      margin-top: 2rem;
+      text-align: center;
+    }
+
+    .stats .stat-box {
+      background-color: #f0f8ff;
+      padding: 1rem;
+      border-radius: 12px;
+      flex: 1;
+      margin: 0 1rem;
+    }
+
+    .stat-box h3 {
+      margin-bottom: 0.5rem;
+      color: #4A90E2;
+    }
+
+    .progress-section {
+      margin-top: 2rem;
+    }
+
+    .progress-label {
+      margin: 1rem 0 0.5rem;
+      font-weight: 500;
+    }
+
+    .progress-bar {
+      width: 100%;
+      background-color: #ddd;
+      border-radius: 8px;
+      overflow: hidden;
+    }
+
+    .progress-bar span {
+      display: block;
+      height: 14px;
+      background-color: #4A90E2;
+      width: 70%; /* change based on performance */
+    }
+
+    .recent-activity {
+      margin-top: 2rem;
+    }
+
+    .recent-activity ul {
+      list-style: none;
+      padding: 0;
+    }
+
+    .recent-activity li {
+      background: #f9f9f9;
+      padding: 0.75rem 1rem;
+      border-left: 5px solid #4A90E2;
+      margin-bottom: 0.5rem;
+    }
+
+    footer {
+      background: #002b5c;
+      color: #f1f1f1;
+      text-align: center;
+      padding: 1rem;
+      margin-top: 3rem;
+    }
+    /* Example: Flex layout */
+.container {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-between;
+}
+
+.column {
+  flex: 1 1 45%; /* Two columns on larger screens */
+  margin: 10px;
+}
+
+/* Responsive images */
+img {
+  max-width: 100%;
+  height: auto;
+}
+/* Mobile (phones) */
+@media (max-width: 768px) {
+  .container {
+    flex-direction: column;
+  }
+
+  .column {
+    flex: 1 1 100%;
+  }
+
+  header, footer {
+    text-align: center;
+  }
+
+  nav ul {
+    flex-direction: column;
+    padding: 0;
+  }
+
+  nav li {
+    margin: 10px 0;
+  }
+}
+
+
+  </style>
+</head>
+<body>
+
+  <!-- Header -->
+  <header class="header">
+    <div class="logo">QuizMaster Pro</div>
+    <nav class="nav-links">
+      <a href="index.html">Home</a>
+      <a href="index.html#categories">Categories</a>
+      <a href="#">Profile</a>
+      <a href="#login">Logout</a>
+    </nav>
+  </header>
+
+  <!-- Profile Content -->
+  <div class="profile-container">
+    <div class="profile-header">
+      <img src="./img/icons8-person-64.png" alt="User Avatar" />
+      <div class="profile-details">
+        <h2>Kaliyamoorthi P</h2>
+        <p>Email:kalimoorthi362@gmail.com</p>
+        <p>Member since: Jan 2024</p>
+      </div>
+    </div>
+
+    <div class="stats">
+      <div class="stat-box">
+        <h3>📊 Total Quizzes</h3>
+        <p>38</p>
+      </div>
+      <div class="stat-box">
+        <h3>🔥 Accuracy</h3>
+        <p>84%</p>
+      </div>
+      <div class="stat-box">
+        <h3>🏆 Top Score</h3>
+        <p>980</p>
+      </div>
+    </div>
+
+    <div class="progress-section">
+      <div class="progress-label">Overall Progress</div>
+      <div class="progress-bar"><span style="width: 70%;"></span></div>
+    </div>
+
+    <div class="recent-activity">
+      <h3>🕒 Recent Activity</h3>
+      <ul>
+        <li>Completed "JavaScript Basics" quiz – 18/20 correct</li>
+        <li>Ranked #3 on the Daily Challenge</li>
+        <li>Earned badge: "CSS Champion"</li>
+      </ul>
+    </div>
+  </div>
+
+  <!-- Footer -->
+  <footer>
+    © 2025 Unikey | QuizMaster Pro. All rights reserved.
+  </footer>
+
+</body>
+</html>

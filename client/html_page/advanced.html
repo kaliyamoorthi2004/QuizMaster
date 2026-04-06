@@ -1,0 +1,191 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Advanced HTML5 Questions</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header>
+    <h1>Advanced HTML5 Interview Questions</h1>
+     <nav class="navbar">
+  <a href="../index.html">🏠 Home</a>
+  <a href="index.html">🏠 Basic</a>
+  <a href="intermediate.html">📘 Intermediate</a>
+  <a href="advanced.html">🚀 Advanced</a>
+</nav>
+  </header>
+  <main>
+    <section class="qa">
+      <h3>Q1: What is the shadow DOM?</h3>
+      <p><strong>A:</strong> The shadow DOM is a part of Web Components that encapsulates styles and markup inside a DOM subtree, hiding it from the main document. Example:
+        <code>
+const shadow = element.attachShadow({ mode: 'open' });
+shadow.innerHTML = '<h1>Hello</h1>';
+        </code>
+      </p>
+    </section>
+
+    <section class="qa">
+      <h3>Q2: What are custom elements in HTML5?</h3>
+      <p><strong>A:</strong> Custom elements allow developers to define new HTML tags with custom behavior. Example:
+        <code>
+class MyElement extends HTMLElement {
+  connectedCallback() {
+    this.innerHTML = '<p>Hello custom element!</p>';
+  }
+}
+customElements.define('my-element', MyElement);
+        </code>
+      </p>
+    </section>
+
+    <section class="qa">
+      <h3>Q3: What is the purpose of the &lt;template&gt; tag?</h3>
+      <p><strong>A:</strong> The <code>&lt;template&gt;</code> tag holds HTML that is not rendered until it is inserted into the document via JavaScript.</p>
+    </section>
+
+    <section class="qa">
+      <h3>Q4: What is the &lt;picture&gt; element used for?</h3>
+      <p><strong>A:</strong> The <code>&lt;picture&gt;</code> tag provides multiple sources for an image, useful for responsive images:
+        <code>
+<picture>
+  <source media="(min-width: 650px)" srcset="large.jpg">
+  <source media="(min-width: 465px)" srcset="medium.jpg">
+  <img src="small.jpg" alt="example">
+</picture>
+        </code>
+      </p>
+    </section>
+
+    <section class="qa">
+      <h3>Q5: How does Web Storage API differ from cookies?</h3>
+      <p><strong>A:</strong>
+        <ul>
+          <li><code>localStorage/sessionStorage</code>: Store larger amounts of data client-side.</li>
+          <li>Cookies: Small data size, sent with every request.</li>
+        </ul>
+      </p>
+    </section>
+
+    <section class="qa">
+      <h3>Q6: What are ARIA roles?</h3>
+      <p><strong>A:</strong> ARIA (Accessible Rich Internet Applications) roles improve accessibility for assistive technologies.
+        <br>Example: <code>&lt;div role="navigation"&gt;</code>
+      </p>
+    </section>
+
+    <section class="qa">
+      <h3>Q7: What is the difference between defer and async attributes in script tags?</h3>
+      <p><strong>A:</strong>
+        <ul>
+          <li><code>async</code>: Executes script as soon as it is loaded (not in order).</li>
+          <li><code>defer</code>: Executes script after parsing HTML (in order).</li>
+        </ul>
+      </p>
+    </section>
+
+    <section class="qa">
+      <h3>Q8: What are microdata and RDFa in HTML?</h3>
+      <p><strong>A:</strong> They are ways to add semantic meaning to HTML content for better indexing by search engines.
+        <br>Example: <code>&lt;div itemscope itemtype="https://schema.org/Person"&gt;</code>
+      </p>
+    </section>
+
+    <section class="qa">
+      <h3>Q9: What is the &lt;output&gt; element?</h3>
+      <p><strong>A:</strong> Represents the result of a calculation or user action. Often used in forms.
+        <code>
+&lt;form oninput="res.value=parseInt(a.value)+parseInt(b.value)"&gt;
+  &lt;input name="a"&gt;+&lt;input name="b"&gt;=&lt;output name="res"&gt;&lt;/output&gt;
+&lt;/form&gt;
+        </code>
+      </p>
+    </section>
+
+    <section class="qa">
+      <h3>Q10: What are HTML5 Web Workers?</h3>
+      <p><strong>A:</strong> Web Workers run JavaScript in the background, allowing multi-threading without blocking UI.
+        <br>Example:
+        <code>
+const worker = new Worker("worker.js");
+worker.postMessage("start");
+        </code>
+      </p>
+    </section>
+
+    <section class="qa">
+      <h3>Q11: How do you make a page mobile responsive using HTML?</h3>
+      <p><strong>A:</strong> Use the viewport meta tag:
+        <code>
+&lt;meta name="viewport" content="width=device-width, initial-scale=1.0"&gt;
+        </code>
+        and responsive layout with CSS.
+      </p>
+    </section>
+
+    <section class="qa">
+      <h3>Q12: What are the differences between SVG and Canvas?</h3>
+      <p><strong>A:</strong>
+        <ul>
+          <li><strong>SVG:</strong> XML-based, resolution-independent.</li>
+          <li><strong>Canvas:</strong> Pixel-based, better for complex drawings.</li>
+        </ul>
+      </p>
+    </section>
+
+    <section class="qa">
+      <h3>Q13: What is a manifest file in HTML5?</h3>
+      <p><strong>A:</strong> The manifest file allows a web app to work offline by caching files. It's used in Progressive Web Apps (PWAs).</p>
+    </section>
+
+    <section class="qa">
+      <h3>Q14: What are inline SVGs?</h3>
+      <p><strong>A:</strong> SVG code written directly inside the HTML document using the <code>&lt;svg&gt;</code> tag. It allows full styling and scripting.</p>
+    </section>
+
+    <section class="qa">
+      <h3>Q15: What are the new form elements in HTML5?</h3>
+      <p><strong>A:</strong> HTML5 added elements like <code>&lt;datalist&gt;</code>, <code>&lt;output&gt;</code>, <code>&lt;progress&gt;</code>, and <code>&lt;meter&gt;</code>.</p>
+    </section>
+
+    <section class="qa">
+      <h3>Q16: What is the difference between &lt;embed&gt;, &lt;object&gt;, and &lt;iframe&gt;?</h3>
+      <p><strong>A:</strong>
+        <ul>
+          <li><code>&lt;embed&gt;</code>: Embeds external resources like PDF, Flash.</li>
+          <li><code>&lt;object&gt;</code>: Embeds multimedia or HTML apps.</li>
+          <li><code>&lt;iframe&gt;</code>: Embeds another HTML page.</li>
+        </ul>
+      </p>
+    </section>
+
+    <section class="qa">
+      <h3>Q17: What is the role of crossorigin attribute in HTML5?</h3>
+      <p><strong>A:</strong> It allows handling cross-origin requests like images or fonts. Example: <code>crossorigin="anonymous"</code></p>
+    </section>
+
+    <section class="qa">
+      <h3>Q18: What is contenteditable attribute?</h3>
+      <p><strong>A:</strong> It makes any element editable. Example:
+        <code>&lt;div contenteditable="true"&gt;Edit me&lt;/div&gt;</code>
+      </p>
+    </section>
+
+    <section class="qa">
+      <h3>Q19: What is the inert attribute in HTML?</h3>
+      <p><strong>A:</strong> It disables interaction with an element and its descendants. Still experimental but useful in dialogs and modals.</p>
+    </section>
+
+    <section class="qa">
+      <h3>Q20: What is lazy loading in HTML?</h3>
+      <p><strong>A:</strong> HTML5 supports lazy loading with <code>loading="lazy"</code> on images and iframes to defer offscreen content.
+        <code>&lt;img src="image.jpg" loading="lazy"&gt;</code>
+      </p>
+    </section>
+  </main>
+  <footer>
+    <p>&copy; 2025 HTML5 Interview Guide | Advanced Level</p>
+  </footer>
+</body>
+</html>

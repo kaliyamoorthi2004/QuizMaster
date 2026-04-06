@@ -1,0 +1,151 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Aptitude Quiz - Unikey</title>
+   <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <style>
+    body {
+      font-family: Arial, sans-serif;
+      background: #fefce8;
+      padding: 20px;
+    }
+    h1 {
+      text-align: center;
+      color: #ca8a04;
+    }
+    .quiz-container {
+      max-width: 800px;
+      margin: auto;
+      background: white;
+      padding: 20px;
+      border-radius: 10px;
+      box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+    }
+    .question {
+      margin-bottom: 20px;
+    }
+    .question h3 {
+      color: #78350f;
+    }
+    label {
+      display: block;
+      margin: 8px 0;
+      cursor: pointer;
+    }
+    button {
+      background: #ca8a04;
+      color: white;
+      border: none;
+      padding: 10px 20px;
+      border-radius: 6px;
+      cursor: pointer;
+    }
+    .result {
+      margin-top: 20px;
+      font-size: 1.2rem;
+      font-weight: bold;
+    }
+    /* Example: Flex layout */
+.container {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-between;
+}
+
+.column {
+  flex: 1 1 45%; /* Two columns on larger screens */
+  margin: 10px;
+}
+
+/* Responsive images */
+img {
+  max-width: 100%;
+  height: auto;
+}
+/* Mobile (phones) */
+@media (max-width: 768px) {
+  .container {
+    flex-direction: column;
+  }
+
+  .column {
+    flex: 1 1 100%;
+  }
+
+  header, footer {
+    text-align: center;
+  }
+
+  nav ul {
+    flex-direction: column;
+    padding: 0;
+  }
+
+  nav li {
+    margin: 10px 0;
+  }
+}
+
+  </style>
+</head>
+<body>
+  <h1>Aptitude Practice Quiz</h1>
+  <div class="quiz-container" id="quiz">
+    <form id="quizForm">
+      <div class="question">
+        <h3>1. What is the next number in the sequence: 2, 4, 8, 16, ?</h3>
+        <label><input type="radio" name="q1" value="a"> 18</label>
+        <label><input type="radio" name="q1" value="b"> 20</label>
+        <label><input type="radio" name="q1" value="c"> 32</label>
+      </div>
+      <div class="question">
+        <h3>2. If the cost of 5 pens is ₹60, what is the cost of 1 pen?</h3>
+        <label><input type="radio" name="q2" value="a"> ₹12</label>
+        <label><input type="radio" name="q2" value="b"> ₹15</label>
+        <label><input type="radio" name="q2" value="c"> ₹10</label>
+      </div>
+      <div class="question">
+        <h3>3. What is the square root of 144?</h3>
+        <label><input type="radio" name="q3" value="a"> 11</label>
+        <label><input type="radio" name="q3" value="b"> 12</label>
+        <label><input type="radio" name="q3" value="c"> 13</label>
+      </div>
+      <div class="question">
+        <h3>4. If A = 5, B = 10, then A + B = ?</h3>
+        <label><input type="radio" name="q4" value="a"> 10</label>
+        <label><input type="radio" name="q4" value="b"> 15</label>
+        <label><input type="radio" name="q4" value="c"> 20</label>
+      </div>
+      <div class="question">
+        <h3>5. If a car travels 60 km in 1.5 hours, what is its speed?</h3>
+        <label><input type="radio" name="q5" value="a"> 40 km/hr</label>
+        <label><input type="radio" name="q5" value="b"> 45 km/hr</label>
+        <label><input type="radio" name="q5" value="c"> 50 km/hr</label>
+      </div>
+      <button type="button" onclick="checkAnswers()">Submit Answers</button>
+    </form>
+    <div class="result" id="result"></div>
+  </div>
+  <script>
+    function checkAnswers() {
+      const answers = {
+        q1: 'c',
+        q2: 'a',
+        q3: 'b',
+        q4: 'b',
+        q5: 'b'
+      };
+      let score = 0;
+      for (let i = 1; i <= 5; i++) {
+        const q = document.querySelector(`input[name="q${i}"]:checked`);
+        if (q && q.value === answers[`q${i}`]) {
+          score++;
+        }
+      }
+      document.getElementById("result").textContent = `You scored ${score} out of 5!`;
+    }
+  </script>
+</body>
+</html>

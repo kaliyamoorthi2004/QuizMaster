@@ -1,0 +1,214 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Practice Quiz Zone - Unikey</title>
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;600&display=swap" rel="stylesheet">
+   <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <style>
+   * {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: 'Poppins', sans-serif;
+}
+body {
+  background: #f5f5fa;
+  color: #333;
+}
+header {
+  background: #002b5c;
+  padding: 30px;
+  color: #fff;
+  text-align: center;
+  box-shadow: 0 4px 10px rgba(0, 0, 0, 0.15);
+}
+header h1 {
+  font-size: 2.7rem;
+}
+.hero {
+  background: #eef2ff;
+  padding: 60px 20px;
+  color: #4f46e5;
+  text-align: center;
+}
+.hero h2 {
+  font-size: 2.2rem;
+  margin-bottom: 10px;
+}
+.hero p {
+  font-size: 1.2rem;
+  color: #555;
+}
+.quiz-categories {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+  gap: 30px;
+  padding: 50px 40px;
+}
+.quiz-card {
+  background: #fff;
+  border-radius: 20px;
+  padding: 30px 20px;
+  text-align: center;
+  box-shadow: 0 8px 24px rgba(0,0,0,0.08);
+  transition: all 0.3s ease;
+}
+.quiz-card:hover {
+  transform: translateY(-8px);
+  box-shadow: 0 12px 32px rgba(0,0,0,0.15);
+}
+.quiz-card img {
+  width: 64px;
+  height: 64px;
+  margin-bottom: 15px;
+}
+.quiz-card h3 {
+  font-size: 1.6rem;
+  color: #4f46e5;
+}
+.quiz-card button {
+  margin-top: 15px;
+  padding: 10px 24px;
+  border: none;
+  background-color: #4f46e5;
+  color: white;
+  font-size: 1rem;
+  border-radius: 10px;
+  cursor: pointer;
+  transition: background 0.3s;
+}
+.quiz-card button:hover {
+  background-color: #3730a3;
+}
+footer {
+  background: #002b5c;
+  color: #fff;
+  text-align: center;
+  padding: 25px 10px;
+  margin-top: 50px;
+}
+footer a {
+  color: #a5b4fc;
+  margin: 0 12px;
+  text-decoration: none;
+  display: inline-flex;
+  align-items: center;
+}
+footer a img {
+  margin-right: 6px;
+}
+header {
+  background: #002b5c;
+  color: white;
+  padding: 1.5rem;
+  text-align: center;
+}
+
+nav {
+  margin-top: 10px;
+}
+
+nav a {
+  color: #fff;
+  margin: 0 10px;
+  text-decoration: none;
+  font-weight: bold;
+}
+/* Example: Flex layout */
+.container {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-between;
+}
+
+.column {
+  flex: 1 1 45%; /* Two columns on larger screens */
+  margin: 10px;
+}
+
+/* Responsive images */
+img {
+  max-width: 100%;
+  height: auto;
+}
+/* Mobile (phones) */
+@media (max-width: 768px) {
+  .container {
+    flex-direction: column;
+  }
+
+  .column {
+    flex: 1 1 100%;
+  }
+
+  header, footer {
+    text-align: center;
+  }
+
+  nav ul {
+    flex-direction: column;
+    padding: 0;
+  }
+
+  nav li {
+    margin: 10px 0;
+  }
+}
+
+
+  </style>
+</head>
+<body>
+  <header>
+    <h1>🚀 Unikey Practice Quiz Mode</h1>
+    <nav class="navbar">
+      <a href="../index.html">🏠 Home</a>
+    </nav>
+  </header>
+
+  <section class="hero">
+    <h2>Boost Your Knowledge with Practice Quizzes!</h2>
+    <p>Choose your topic below and get started today!</p>
+  </section>
+
+  <section class="quiz-categories">
+    <div class="quiz-card">
+      <img src="https://img.icons8.com/color/96/html-5--v1.png" alt="HTML Icon"/>
+      <h3>HTML</h3>
+      <button onclick="location.href='quiz-html.html'">Start Quiz</button>
+    </div>
+    <div class="quiz-card">
+      <img src="https://img.icons8.com/color/96/css3.png" alt="CSS Icon"/>
+      <h3>CSS</h3>
+      <button onclick="location.href='quiz-css.html'">Start Quiz</button>
+    </div>
+    <div class="quiz-card">
+      <img src="https://img.icons8.com/color/96/javascript--v1.png" alt="JavaScript Icon"/>
+      <h3>JavaScript</h3>
+      <button onclick="location.href='quiz-js.html'">Start Quiz</button>
+    </div>
+    <div class="quiz-card">
+      <img src="https://img.icons8.com/color/96/calculator.png" alt="Aptitude Icon"/>
+      <h3>Aptitude</h3>
+      <button onclick="location.href='quiz-aptitude.html'">Start Quiz</button>
+    </div>
+    <div class="quiz-card">
+      <img src="https://img.icons8.com/color/96/globe--v1.png" alt="General Knowledge Icon"/>
+      <h3>General Knowledge</h3>
+      <button onclick="location.href='quiz-gk.html'">Start Quiz</button>
+    </div>
+  </section>
+
+  <footer>
+    <p>&copy; 2025 Unikey Learning Zone. All rights reserved.</p>
+    <div>
+      <a href="#"><img src="https://img.icons8.com/ios-filled/24/github.png"/> GitHub</a>
+      <a href="#"><img src="https://img.icons8.com/ios-filled/24/linkedin.png"/> LinkedIn</a>
+      <a href="#"><img src="https://img.icons8.com/ios-filled/24/email.png"/> Contact</a>
+    </div>
+  </footer>
+</body>
+
+</html>

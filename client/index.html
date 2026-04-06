@@ -1,0 +1,149 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>QuizMaster Pro</title>
+  <link rel="stylesheet" href="style.css">
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;600&display=swap" rel="stylesheet">
+  
+</head>
+
+<body>
+
+  <!-- Header -->
+  <header class="header">
+    <nav>
+      <div class="logo">
+  <span style="font-size: 1.8rem; font-weight: 600;">
+    <span style="color: #ffca28;">Quiz</span>Master<span style="color: #ffca28;">Pro</span>
+  </span>
+</div>
+
+      <div class="menu-toggle" id="menu-toggle">☰</div>
+      <ul class="nav-links">
+        <li><a href="#home">Home</a></li>
+        <li><a href="#categories">Categories</a></li>
+        <li><a href="#daily">Daily Challenge</a></li>
+        <li><a href="profile.html">Profile</a></li>
+        <li><a href="#login">Login</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <!-- Hero Section -->
+  <section id="home" class="hero">
+    <div style="max-width: 1200px; margin: auto; display: flex; flex-wrap: wrap; align-items: center; justify-content: center;">
+      <div style="flex: 1; min-width: 300px; padding: 1rem;">
+        <h1>Sharpen Your Skills With Smart Quizzes</h1>
+        <p>Ready to test your knowledge and climb the leaderboard? Dive into curated quiz categories, daily challenges, and more.</p>
+        <a href="#categories" class="hero-btn">🚀 Start Quiz Now</a>
+      </div>
+      <div style="flex: 1; min-width: 300px; text-align: center; padding: 1rem;">
+        <img src="./img/img.jpg" alt="Quiz Illustration" style="max-width: 100%; border-radius: 15px; box-shadow: 0 8px 20px rgba(0,0,0,0.2);">
+      </div>
+    </div>
+  </section>
+
+  <!-- Categories -->
+  <section id="categories" class="categories">
+    <h2>Choose a Category</h2>
+    <div class="category-cards">
+      <a href="./html_page/index.html"><div class="card"><img src="./img/html.png" alt="HTML"><h3>HTML</h3><p>Basics to advanced HTML5 questions</p></div></a>
+      <a href="./css_page/basic.html"><div class="card"><img src="./img/css.png" alt="CSS"><h3>CSS</h3><p>Style your knowledge with CSS3</p></div></a>
+      <a href="./javascript_page/basic.html"><div class="card"><img src="./img/js.png" alt="JavaScript"><h3>JavaScript</h3><p>Master the scripting language of the web</p></div></a>
+      <a href="./aptitude_page/index.html"><div class="card"><img src="./img/Aptitude.jpeg" alt="Aptitude"><h3>Aptitude</h3><p>Improve logical reasoning & math skills</p></div></a>
+      <a href="./gener-knowledge/gen-index.html"><div class="card"><img src="./img/General Knowledge.png" alt="General Knowledge"><h3>General Knowledge</h3><p>Stay sharp with current affairs and facts</p></div></a>
+    </div>
+  </section>
+
+  <!-- Daily Challenge -->
+  <section id="daily" class="daily-challenge">
+    <h2>Daily Challenge</h2>
+    <div class="challenge-card">
+      <h3>Today's Challenge: General Quiz</h3>
+      <p>Test your brain with a quick 5-question quiz and earn extra points!</p>
+      <div class="challenge-meta">
+       <span id="challenge-timer">⏳ Time left: 24:00:00</span>
+
+      </div>
+      <a href="./quiz/index.html" class="hero-btn" id="start-daily">Start Challenge</a>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer class="footer">
+    <div class="footer-container">
+      <div class="footer-col">
+        <h3>About Unikey</h3>
+        <p>QuizMaster Pro is your smart companion for interactive learning. Practice quizzes, challenge yourself daily, and improve your skills.</p>
+      </div>
+      <div class="footer-col">
+        <h3>Quick Links</h3>
+        <a href="#home">🏠 Home</a>
+        <a href="#categories">🗂 Categories</a>
+        <a href="#daily">📅 Daily Challenge</a>
+        <a href="profile.html">👤 Profile</a>
+      </div>
+      <div class="footer-col">
+        <h3>Contact Us</h3>
+        <p>Email: kalimoorthi@gmail.com</p>
+        <p>Phone: +91 9345250698</p>
+        <p>Location: Chennai, Tamil Nadu</p>
+        <div class="social-icons">
+          <a href="https://www.facebook.com/kali.moorthi.94"><img src="./img/icons8-facebook-logo-48.png" alt="Facebook"></a>
+          <a href="https://www.linkedin.com/in/kaliyamoorthi-p-54a519325/"><img src="./img/icons8-linkedin-logo-48.png" alt="LinkedIn"></a>
+          <a href="https://www.instagram.com/kaliyamoorthi321/?__pwa=1"><img src="./img/icons8-instagram-logo-94.png" alt="Instagram"></a>
+        </div>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <p>© 2025 Unikey | QuizMaster Pro. All rights reserved.</p>
+    </div>
+  </footer>
+
+</body>
+
+<script>
+  // Toggle navigation menu on small screens
+ document.addEventListener("DOMContentLoaded", function () {
+    const toggle = document.getElementById("menu-toggle");
+    const nav = document.getElementById("nav-links");
+
+    toggle.addEventListener("click", () => {
+      nav.classList.toggle("active");
+    });
+  });
+
+
+
+  function startCountdown(duration, display) {
+    let timer = duration, hours, minutes, seconds;
+    setInterval(() => {
+      hours = parseInt(timer / 3600, 10);
+      minutes = parseInt((timer % 3600) / 60, 10);
+      seconds = parseInt(timer % 60, 10);
+
+      hours = hours < 10 ? "0" + hours : hours;
+      minutes = minutes < 10 ? "0" + minutes : minutes;
+      seconds = seconds < 10 ? "0" + seconds : seconds;
+
+      display.textContent = `⏳ Time left: ${hours}:${minutes}:${seconds}`;
+
+      if (--timer < 0) {
+        display.textContent = "✅ Challenge Expired";
+        clearInterval();
+      }
+    }, 1000);
+  }
+
+  window.onload = () => {
+    const display = document.getElementById("challenge-timer");
+    // 24 hours in seconds
+    const totalSeconds = 24 * 60 * 60;
+    startCountdown(totalSeconds, display);
+  };
+</script>
+
+
+</html>
